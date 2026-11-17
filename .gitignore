@@ -1,0 +1,30 @@
+# exported meetings: recordings, reports, transcripts and indexes are real meeting data
+Meetings/
+*.mp4
+*.m4a
+*.mp3
+*.webm
+*.mov
+*.wav
+*.mkv
+Meeting Index.csv
+meetings_index.json
+MEETINGS_INDEX.md
+*.csv
+
+# credentials and app state (normally under %APPDATA%\ReadAIDownloader, never in the repo)
+credentials.bin
+*.bin
+settings.json
+meetings_cache.json
+*.log
+.env
+.env.*
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
