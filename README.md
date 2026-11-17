@@ -13,6 +13,10 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-d97757?logo=anthropic)
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 ## Overview
 
 [Read AI](https://www.read.ai/) records meetings and produces summaries, chapters, action items and transcripts.
@@ -26,6 +30,20 @@ CSV and Markdown index lists everything that was exported. The app was built in 
 internal archive.
 
 No meeting data, transcripts, tokens or client IDs are in this repository.
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+The meeting-notes service had no practical bulk export, so archiving client meetings meant opening and downloading each one by hand. The recordings it served also couldn't be seeked in desktop players. I wanted a one-pass archive, sorted by client, that never stores credentials in plain text.
+
+## 📈 Impact
+
+- Bulk export in one pass: each meeting becomes a recording, a Markdown report and a transcript, filed in a per-client folder with a CSV index
+- Recordings made seekable with a lossless ffmpeg remux, at about 1 second per hour of video, with no re-encoding
+- No third-party dependencies, credentials encrypted with Windows DPAPI, and 14 offline unit tests passing
+
+`0 dependencies` · `14 tests` · `OAuth 2.1 + PKCE`
+<!-- showcase:why-impact:end -->
 
 ## Features
 
@@ -155,3 +173,11 @@ Designed and built by Abdul Raqeeb Khatri, with Claude Code and Codex as AI pair
 ## License
 
 [MIT](LICENSE) © 2026 Abdul Raqeeb Khatri. Not affiliated with Read AI.
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+
+**Related projects:** [Video Transcriber](https://github.com/Ark310/video-transcriber) · [YouTube Video Downloader](https://github.com/Ark310/youtube-video-downloader) · [Enterprise Knowledge Platform](https://github.com/Ark310/enterprise-knowledge-platform)
+<!-- showcase:footer:end -->
