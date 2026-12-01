@@ -14,7 +14,7 @@
 ![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-d97757?logo=anthropic)
 
 <!-- showcase:banner:start -->
-> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://portfolio.khatris.ca) · [💼 Experience](https://github.com/Ark310/experience)
 <!-- showcase:banner:end -->
 
 ## Overview
@@ -177,7 +177,7 @@ Designed and built by Abdul Raqeeb Khatri, with Claude Code and Codex as AI pair
 <!-- showcase:footer:start -->
 ---
 
-<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://portfolio.khatris.ca">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
 
 **Related projects:** [Video Transcriber](https://github.com/Ark310/video-transcriber) · [YouTube Video Downloader](https://github.com/Ark310/youtube-video-downloader) · [Enterprise Knowledge Platform](https://github.com/Ark310/enterprise-knowledge-platform)
 <!-- showcase:footer:end -->
